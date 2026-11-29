@@ -1,0 +1,11 @@
+{
+	"name": "LS_ADLS",
+	"properties": {
+		"description": "Used by ADF to connect storage account\n",
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://caresyncaproject.dfs.core.windows.net/"
+		}
+	}
+}
