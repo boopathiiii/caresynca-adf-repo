@@ -78,7 +78,7 @@
 					"source": {
 						"type": "AzureSqlSource",
 						"sqlReaderQuery": {
-							"value": "select * from PUBLIC.@{activity('Read Table Details').output.firstRow.source_table_name}; ",
+							"value": "SELECT * FROM [PUBLIC].@{activity('Read Table Details').output.firstRow.source_table_name};",
 							"type": "Expression"
 						},
 						"queryTimeout": "02:00:00",
